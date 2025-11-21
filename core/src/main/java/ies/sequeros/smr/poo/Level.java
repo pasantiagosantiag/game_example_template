@@ -43,19 +43,7 @@ public class Level extends ALevel implements Screen, InputProcessor {
     }
     public void createElements(){
         //CREAR UN CLASE ESTÁTICA QUE DEVUELVA LA REGIÓN CON LOS DIFERENTES ENEMIGOS
-        player = new Player(this.me.getRegion("p1"), 0, this.size - this.cellSize, cellSize, cellSize, 150, 150);
-        r1 = new Reward(this.me.getRegion("o1"), 12 * cellSize, 10 * cellSize, cellSize, cellSize, 150);
-        r2 = new Reward(this.me.getRegion("o2"), 10 * cellSize, 5 * cellSize, cellSize, cellSize, 100);
-        r3 = new Reward(this.me.getRegion("o2"), cellSize, cellSize, cellSize, cellSize, 100);
-        e1 = new EnemyWithRadar(this.me.getRegion("e1"), 120, 120, cellSize, cellSize, 10f, 0f, DIRECTION.HORIZONTAL, 200f);
-
-        this.e1.setDistanceWithEntity(50.0f);
-        this.e1.setAttackDirection(DIRECTION.HORIZONTAL);
-        this.e1.setRadarType(DIRECTION.HORIZONTAL);
-        this.e2 = new EnemyWithRadar(me.getRegion("e2"), 5 * cellSize, 160, cellSize, cellSize, 0f, 50f, DIRECTION.VERTICAL, 75f);
-        this.e2.setDistanceWithEntity(50f);
-        this.e2.setAttackDirection(DIRECTION.CIRCLE);
-        this.e2.setRadarType(DIRECTION.CIRCLE);
+      
     }
     public void reset(){
         this.player.setLife(100);
